@@ -1,0 +1,10 @@
+name: ara3241
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Bookbinding Batch Estimator — estimates yield, losses and material per finished piece in a bookbinding batch (ARA 3241, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3241:
+    main: src/main.cr
